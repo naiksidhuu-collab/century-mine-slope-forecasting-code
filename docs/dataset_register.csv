@@ -1,0 +1,17 @@
+field,value
+Original source,"de Wit, T. (2025). Data used for the study of time-lapse velocity variations during an open-pit mine slope failure using seismic noise interferometry. Zenodo record 15003054"
+DOI,10.5281/zenodo.15003054 (per Zenodo API; the 84.8 GB full record noted in Phase 1 is 10.5281/zenodo.14969229)
+Download URL,https://zenodo.org/api/records/15003054/files/Data.zip/content
+Downloaded,2026-12-13; Data.zip 8943265 bytes; md5 3adeb6c853d2e87249b7d3549a2a00ca (matches Zenodo); sha256 b0d3eca632c5c7831d391f6f90b4d88b1a7384b3eb596c19ddaaf64147a24d22
+Licence,CC BY 4.0 (attribution required)
+Describing paper,"de Wit, T. & Snieder, R. (2026). Did they blow it? Time-lapse velocity variations during an open-pit mine slope failure using seismic noise interferometry. Seismica 5(1). doi:10.26443/seismica.v5i1.1902"
+Mine,"Century Mine (MMG), open-cut Zn-Pb-Ag, Lower Carpentaria, north-west Queensland, Australia; western slope (shale and sandstone)"
+Documented events,"Blast at foot of slope 11 Feb 2014 10:40 local; heavy rain 16 Feb (115 mm); slope failure initiation 23 Feb 2014 (paper)"
+Prism data period,"20 Nov 2013 - 6 Aug 2014 (West Wall file to 20 Feb; SW Corner file 1 Jan - 6 Aug)"
+Prism records,"82,401 rows, 160 prisms (SW Corner) + 7,178 rows, 49 prisms (West Wall; 37 overlap)"
+Prism sampling,"Irregular. Median interval 4.0 h per prism; 5-95%: 1.9-21 h; max gap per prism median 131 h"
+Missing values,"No NaN cells. Missingness is in time: prisms skip cycles, 3 days with no readings at all (22 Jun, 7 Jul, 18 Jul), and readings fall from ~380/day to ~55/day on 23-25 Feb"
+Rain,"Daily, 1 Jan 2013 - 31 Dec 2014, 7/730 missing, BoM quality flag N (unchecked)"
+Seismic events,"1,171 located events, 25 Dec 2013 - 1 Apr 2014"
+dv/v,"44 two-day values, 25 Dec 2013 - 22 Mar 2014"
+Not in archive,"The ground-based radar line-of-sight series shown in the paper's Fig. 4. Slope geometry, bench design, strength parameters, groundwater, temperature and excavation history are also absent"

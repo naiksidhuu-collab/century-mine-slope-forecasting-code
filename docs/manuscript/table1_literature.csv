@@ -1,0 +1,7 @@
+Study,Monitoring data,Model,Validation,Comparators,Intervals,Data access
+Du et al. (2019),"Ground-based radar and hydrological sensors, Anjialing open pit; 150 acquisitions",Ensemble of ML regressors,Fixed 50/50/50 train/validation/test split,Member ML models,None reported,Not public
+Li and Qiu (2023),"46 daily values from one point, Jianshan open pit",Sparrow-search-optimised extreme learning machine,First 24 / last 14 samples,"ELM, PSO-ELM, GM(1,1), BP network",None,Table in article
+Zhang et al. (2025),"Ground-based radar point cloud (114,283 points), clustered; Bayan Obo open pit",VMD + GRU/LSTM,Fixed 70/30 and 80/20 splits,"ARIMA, LSTM, TCN",None,On request
+Li et al. (2025),101 GNSS stations and 3 radars,Dynamic graph + DCRNN/GWNet,Fixed 60/10/30 split,"Informer, Crossformer, DCRNN, GWNet",None,On request
+Zhou et al. (2026),"GNSS and other sensors, 210 points at 45 landslides","Physics-informed LSTM, online learning","80/20 split, cross-site tests, rolling prediction","SARIMA, XGBoost, LSTM, Transformer and others",Learned acceleration distribution,On request
+This study,"160 ATS prisms through one instability, Century Mine","Boosted trees, ridge, LSTM (direct and residual)",Walk-forward with embargo; held-out spatial clusters; by regime,"Persistence; constant velocity (1-day, 3-day, tuned window); inverse velocity; Kalman local linear trend","Conformal (split, rolling, speed-conditioned, adaptive)",Public (CC BY 4.0)

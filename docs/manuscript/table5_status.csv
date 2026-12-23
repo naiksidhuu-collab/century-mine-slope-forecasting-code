@@ -1,0 +1,6 @@
+Status,Analyses
+Specified before any result,"Panel, targets, features, regimes and test windows; persistence, 1-day CV, inverse velocity, ridge and boosted trees (direct and residual); chronological and held-out designs; split CQR and ACI; exceedance classification and failure-time back-analysis; leave-one-group-out ablation and SHAP; primary comparisons later formalised as H1 to H3"
+Recorded in a time-stamped protocol before results,Velocity-gated regime switch
+Post hoc (after first results),Exclusion of forecasts spanning the 21 May instrument step
+"Added after first results, settings fixed before running",LSTM (direct and residual) and seed check; one-at-a-time tree settings
+"Added after first results, exploratory",3-day and tuned CV; Kalman local linear trend; nested tuning; inverse-velocity sensitivity; censoring and prism-loss analyses; data freshness; speed and acceleration classes; noise-scaled errors; block bootstrap and Holm adjustment; rolling and speed-conditioned calibration; alarm metrics; validation-design sensitivity; additive feature groups

@@ -1,0 +1,32 @@
+key,value,definition
+step_prisms_reporting_21May,106,prisms with at least one reading on 21 May 2014
+step_prisms_in_cycle,90,prisms read between 08:00 and 10:00 on 21 May 2014
+step_prisms_stepped,82,"of those, prisms whose change from the previous reading exceeded 10 mm"
+step_prisms_towards_instrument,82,"of the stepped prisms, those that moved towards the instrument"
+step_min_mm,13.4049289370069,smallest step among stepped prisms (mm)
+step_max_mm,121.72608682316968,largest step (mm)
+step_median_mm,55.049054972869016,median step among stepped prisms (mm)
+coord_shift_max_m_21_23May,0.3680035333473709,"largest change in coordinates between consecutive readings, 21-23 May 2014 (m)"
+d3_change_per_prism_median_q25_mm,9.429249600117242,25th percentile over prisms of each prism's median 3D coordinate change between readings (mm)
+d3_change_per_prism_median_median_mm,11.364418156932608,median of the same (mm)
+d3_change_per_prism_median_q75_mm,14.824721258125775,75th percentile of the same (mm)
+los_change_per_prism_median_median_mm,0.9999999999762998,median over prisms of each prism's median absolute LOS change between readings (mm)
+lost_prisms_last_reading_2014-02-22,22,lost prisms whose last reading was on 2014-02-22
+lost_prisms_last_reading_2014-02-23,3,lost prisms whose last reading was on 2014-02-23
+max_abs_disp_m,16.615519836849,largest absolute LOS displacement of any prism in the panel (m)
+valid_targets_incl_january_6h_pre_failure,7228,"panel rows with a valid 6h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_6h_failure_accel,3420,"panel rows with a valid 6h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_6h_post_failure,26778,"panel rows with a valid 6h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_24h_pre_failure,9460,"panel rows with a valid 24h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_24h_failure_accel,5064,"panel rows with a valid 24h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_24h_post_failure,27508,"panel rows with a valid 24h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_72h_pre_failure,7982,"panel rows with a valid 72h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_72h_failure_accel,4393,"panel rows with a valid 72h target from 1 Jan 2014, by regime"
+valid_targets_incl_january_72h_post_failure,25843,"panel rows with a valid 72h target from 1 Jan 2014, by regime"
+window_10Mar_24h_MAE_kalman_llt,10.59127866643801,"24 h MAE of kalman_llt, chronological design, test window starting 10 Mar 2014 (mm)"
+window_10Mar_24h_MAE_const_velocity,3.8294021999147723,"24 h MAE of const_velocity, chronological design, test window starting 10 Mar 2014 (mm)"
+window_10Mar_24h_MAE_cv_3d,3.664246771884056,"24 h MAE of cv_3d, chronological design, test window starting 10 Mar 2014 (mm)"
+window_10Mar_24h_n,3485,forecasts in that window
+v90_peak_window_median,124.97500000003527,"median of the plotted 90th-percentile absolute 1-day velocity (Figure 1d), 15 Mar to 15 Apr 2014 (mm/day)"
+v90_peak_max,219.199999999934,"maximum of the plotted 90th-percentile absolute 1-day velocity (Figure 1d), whole record (mm/day)"
+v90_peak_max_time,2014-04-05 06:00:00,bin end time of that maximum

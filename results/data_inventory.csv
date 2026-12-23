@@ -1,0 +1,33 @@
+key,value,definition
+sw_rows,82401,rows in South_West_Corner_06082014.csv
+sw_duplicate_rows,1,"rows duplicating an earlier (prism, time)"
+sw_duplicate_prism,31-1637,prism of the duplicate row
+sw_duplicate_time,2014-05-22 21:36:56,time of the duplicate row
+sw_unique_readings,82400,"unique (prism, time) readings"
+sw_prisms,160,prisms
+sw_first_date,2014-01-01,first reading
+sw_last_date,2014-08-06,last reading
+sw_median_interval_h_all,4.011388888888889,median of all reading-to-reading intervals within prisms (h)
+sw_median_interval_h_per_prism,4.1899999999999995,median over prisms of each prism's median reading interval (h)
+dat_identical_to_sw,True,slopeMovement.dat equals the main export (coordinates and slope-distance change)
+noise_sigma_mm,0.5840964343266853,"robust SD (1.4826 x MAD) of residuals from a 15-reading running median, 10 most stable prisms with > 300 readings"
+increment_noise_sd_mm,0.8260370991585643,noise SD of the difference of two readings (sigma x sqrt 2)
+ww_readings,7178,rows in the west-wall export
+ww_prisms,49,west-wall prisms
+ww_first_date,2013-11-20,first west-wall reading
+ww_last_date,2014-02-20,last west-wall reading
+ww_median_interval_h,8.125277777777777,median west-wall reading interval over all intervals (h)
+rain_days,730,daily rows 2013-2014
+rain_missing_days,7,days with no rainfall value
+rain_share_not_quality_controlled,1.0,share of values with BoM quality flag 'N'
+rain_accumulation_periods,1,accumulation periods present (days)
+events_n,1171,"located events, including blasts"
+events_first_date,2013-12-25,first event (AEST)
+events_last_date,2014-04-01,last event (AEST)
+blast_event_time,2014-02-11 10:40:42.503123760,largest event 10:30-11:00 AEST on 11 Feb 2014 (documented blast)
+blast_event_ML,1.3,its local magnitude
+dvv_n,44,dv/v values
+dvv_first_date,2013-12-25,first dv/v epoch
+dvv_last_date,2014-03-22,last dv/v epoch
+dvv_median_spacing_days,2.0347222222222223,median spacing of dv/v epochs (days)
+dvv_first_value,0.0,first dv/v value (%)

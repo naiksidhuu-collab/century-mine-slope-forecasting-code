@@ -1,0 +1,15 @@
+Group,Feature,Definition
+Kinematic,"v_6h, v_1d, v_3d, v_7d","Velocity over 6 h, 1, 3, 7 days (mm/day), last reading carried forward at most 24 h"
+Kinematic,"a_1d, a_3d",Change in 1-day (3-day) velocity over 1 (3) days (mm/day per day)
+Kinematic,inv_v,"1 / max(abs(v_1d), 1 mm/day)"
+Kinematic,inv_v_slope,Least-squares slope of inv_v over the previous 3 days (at least 8 of 12 bins)
+Kinematic,h_since_onset,Hours since v_1d first exceeded 3 mm/day
+Kinematic,d_total,Cumulative LOS displacement since the prism's first reading (mm)
+Kinematic,age_h,Hours since the last actual reading
+Spatial,"E, N, H","Prism easting, northing, elevation at first reading (local mine grid, m)"
+Spatial,v_nbr,Mean v_1d of the 5 nearest other prisms at the same time
+Rainfall,"rain_1d, rain_3d, rain_7d, rain_14d",Sum of BoM daily totals known by forecast time (each known at 09:00 of its day)
+Seismic,"ev_n_1d, ev_n_7d",Located events within 300 m (horizontal) of the prism in the last 1 or 7 days; unknown after 1 Apr 2014
+Seismic,"ev_pot_1d, ev_pot_7d",Summed potency (m3) of those events
+Seismic,h_since_blast,Hours since 11 Feb 2014 10:40 (missing before)
+Seismic velocity,"dvv, dvv_rate","Array-mean dv/v (%) lagged 1 day, and its change per day"

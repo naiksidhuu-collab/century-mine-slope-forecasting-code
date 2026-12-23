@@ -1,0 +1,9 @@
+group,period,active_bins,observed_bins,prisms,unique_readings,valid_24h_forecasts
+lost,pre_failure,2194,1128,25,1349,699
+lost,failure_accel,16,12,10,4,1
+other (not active at onset),pre_failure,968,294,15,300,128
+other (not active at onset),failure_accel,336,25,5,24,5
+other (not active at onset),post_failure,648,546,2,1055,459
+surviving,pre_failure,9944,4539,113,5075,2614
+surviving,failure_accel,16643,7587,113,8583,5058
+surviving,post_failure,52382,34720,111,55753,27049

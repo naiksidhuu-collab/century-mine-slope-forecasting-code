@@ -1,0 +1,11 @@
+,value
+rows_in_file,82401
+exact_duplicate_rows,1
+changes_robust_abs_z_gt_6_reversing,21
+unique_readings,82400
+prisms,160
+reading_to_reading_changes,82240
+prisms_with_zero_change_MAD,3
+changes_in_zero_MAD_prisms,606
+changes_with_defined_robust_z,81634
+changes_robust_abs_z_gt_6,1334

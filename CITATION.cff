@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Century Mine slope displacement forecasting benchmark"
+type: software
+authors:
+  - name: "The authors (to be completed)"
+license: MIT
+references:
+  - type: dataset
+    title: "Data used for the study of time-lapse velocity variations during an open-pit mine slope failure using seismic noise interferometry"
+    authors:
+      - family-names: "de Wit"
+        given-names: "Tjaart"
+    doi: "10.5281/zenodo.15003054"
+    year: 2025
+    license: CC-BY-4.0

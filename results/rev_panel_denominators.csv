@@ -1,0 +1,12 @@
+,value
+grid_start,2014-01-01 12:00:00
+grid_end,2014-08-06 12:00:00
+n_prisms,160
+cartesian_all,139040
+cartesian_from_8jan,134880
+steps_from_8jan,843
+active_rows_all,101868
+active_rows_from_8jan,98025
+observed_share_from_8jan,0.5685284366233104
+prisms_starting_after_8jan,3
+prisms_ending_before_6aug,67

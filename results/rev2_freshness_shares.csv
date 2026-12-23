@@ -1,0 +1,7 @@
+period,fresh,share
+failure_accel,origin and start observed,0.6702211690363349
+failure_accel,"origin observed, start carried forward",0.32977883096366506
+post_failure,origin and start observed,0.8075832485095245
+post_failure,"origin observed, start carried forward",0.1924167514904755
+pre_failure,origin and start observed,0.7265329845975007
+pre_failure,"origin observed, start carried forward",0.2734670154024993
