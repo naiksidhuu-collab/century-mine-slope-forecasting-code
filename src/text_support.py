@@ -60,5 +60,8 @@ put('v90_peak_window_median', float(pk.v1d_abs_p90.median()), 'median of the plo
 put('v90_peak_max', float(q.v1d_abs_p90.max()), 'maximum of the plotted 90th-percentile absolute 1-day velocity (Figure 1d), whole record (mm/day)')
 put('v90_peak_max_time', str(q.loc[q.v1d_abs_p90.idxmax(), 'g']), 'bin end time of that maximum')
 
+dv = pd.read_csv(os.path.join(D, 'velocity-change-measurements', 'mean-velocity-changes.txt'), sep='\t')
+put('dvv_last_date', str(pd.to_datetime(dv.iloc[:, 0]).max().date()), 'last epoch of the dv/v series in the archive')
+
 pd.DataFrame(rows).to_csv(os.path.join(OUT, 'text_support.csv'), index=False)
 print(pd.DataFrame(rows)[['key', 'value']].to_string())

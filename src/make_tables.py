@@ -45,7 +45,7 @@ def per(a, b):
 rows = [['ATS prism export, south-west wall (Quikslope5)', 'Coordinates (local mine grid, m) and atmospherically corrected slope-distance change (mm)',
          per(I.sw_first_date, I.sw_last_date), f"{ig(float(I.sw_rows))} rows ({ig(float(I.sw_unique_readings))} unique readings), {ig(float(I.sw_prisms))} prisms",
          f"Irregular; median interval between a prism's readings {float(I.sw_median_interval_h_all):.1f} h"],
-        ['ATS prism export, west wall', 'Coordinates and cumulative 3D movement (context only)', per(I.ww_first_date, I.ww_last_date),
+        ['ATS prism export, west wall', 'Coordinates and cumulative 3D movement (inspected; not used in any analysis, no line-of-sight column)', per(I.ww_first_date, I.ww_last_date),
          f"{ig(float(I.ww_readings))} readings, {ig(float(I.ww_prisms))} prisms", f"Median {float(I.ww_median_interval_h):.1f} h"],
         ['Bureau of Meteorology station 029167 (Century Mine)', 'Daily rainfall to 09:00', '2013 to 2014', f"{ig(float(I.rain_days))} days, {ig(float(I.rain_missing_days))} missing", 'Daily'],
         ['Borehole geophone array', 'Located microseismic events (time, local magnitude, potency, location)', per(I.events_first_date, I.events_last_date), f"{ig(float(I.events_n))} events", 'Event-based'],

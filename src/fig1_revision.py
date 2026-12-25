@@ -34,7 +34,8 @@ for x0, x1, lab in [(pd.Timestamp('2014-01-08'), ONSET, 'Pre-onset'), (ONSET, PE
     ax[3].text(x0 + (x1 - x0) / 2, 0.12, lab, ha='center', va='bottom', fontsize=7, color='#444444')
 STEP = pd.Timestamp('2014-05-21 09:00')
 for a in ax[2:]: a.axvline(STEP, color='#d62728', lw=1.3, ls='-')
-ax[2].text(STEP + pd.Timedelta('2D'), 2.0, '21 May 09:00: instrument artefact\n(simultaneous 13-122 mm step on\n71 of 106 prisms; not slope movement)', fontsize=6.5, color='#d62728', va='bottom',
+_ts = pd.read_csv(os.path.join(W, 'text_support.csv')).set_index('key')['value'].apply(lambda v: float(v) if str(v).replace('.', '', 1).isdigit() else v)
+ax[2].text(STEP + pd.Timedelta('2D'), 2.0, f"21 May 09:00: instrument artefact\n(simultaneous {_ts['step_min_mm']:.0f}-{_ts['step_max_mm']:.0f} mm step\non {_ts['step_prisms_stepped']:.0f} of the {_ts['step_prisms_in_cycle']:.0f} prisms read;\nnot slope movement)", fontsize=6.5, color='#d62728', va='bottom',
            bbox=dict(facecolor='white', edgecolor='#d62728', lw=0.6, alpha=0.95))
 bb = dict(facecolor='white', edgecolor='none', alpha=0.85, pad=1)
 ax[0].text(BLAST, ax[0].get_ylim()[1] * 0.95, 'blast 11 Feb ', fontsize=7.5, color='#444444', va='top', ha='right', bbox=bb); ax[0].text(ONSET, ax[0].get_ylim()[1] * 0.95, ' onset 23 Feb', fontsize=7.5, va='top', bbox=bb)

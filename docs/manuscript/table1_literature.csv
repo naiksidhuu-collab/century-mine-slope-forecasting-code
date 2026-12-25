@@ -1,5 +1,5 @@
 Study,Monitoring data,Model,Validation,Comparators,Intervals,Data access
-Du et al. (2019),"Ground-based radar and hydrological sensors, Anjialing open pit; 150 acquisitions",Ensemble of ML regressors,Fixed 50/50/50 train/validation/test split,Member ML models,None reported,Not public
+Du et al. (2019),"Ground-based radar and hydrological sensors, Anjialing open pit; 150 acquisitions",Ensemble of ML regressors,Fixed 50/50/50 acquisitions train/validation/test split,Member ML models,None reported,Not public
 Li and Qiu (2023),"46 daily values from one point, Jianshan open pit",Sparrow-search-optimised extreme learning machine,First 24 / last 14 samples,"ELM, PSO-ELM, GM(1,1), BP network",None,Table in article
 Zhang et al. (2025),"Ground-based radar point cloud (114,283 points), clustered; Bayan Obo open pit",VMD + GRU/LSTM,Fixed 70/30 and 80/20 splits,"ARIMA, LSTM, TCN",None,On request
 Li et al. (2025),101 GNSS stations and 3 radars,Dynamic graph + DCRNN/GWNet,Fixed 60/10/30 split,"Informer, Crossformer, DCRNN, GWNet",None,On request
