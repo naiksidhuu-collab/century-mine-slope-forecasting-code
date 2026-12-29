@@ -37,6 +37,7 @@ python -I src/revision2.py          "$WORK" "$WORK" 2000   # 3-day/tuned CV base
 python -I src/metrics_review3.py    "$WORK" "$WORK" 2000   # bias, under-prediction, HLN-corrected DM, H2 ratio of ratios, pinball loss
 python -I src/review3_checks.py     "$WORK" "$WORK" 2000   # 1-day CV with true elapsed time; residual trees anchored on 3-day CV
 python -I src/alarms_confusion.py   "$WORK" "$WORK"        # alarm confusion counts, held-out threshold check, Table S34
+python -I src/available_features_check.py "$WORK" "$WORK" 2000   # residual trees without microseismic and dv/v features, Table S35
 python -I src/prism_loss_audit.py   "$WORK" "$WORK"        # prism-level loss-model population
 python -I src/noise_audit.py        "$DATA" "$WORK"           # noise estimate by prism and period
 python -I src/figure_data.py        "$WORK" "$WORK"   # every series plotted in Figures 1-3 and 5-7, as CSV (figdata_*.csv)
