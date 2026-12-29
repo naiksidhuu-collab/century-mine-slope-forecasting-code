@@ -1,0 +1,161 @@
+prism,first_observation,last_observation,last_observation_by_21Feb_18h,active_on_or_after_20Feb,reporting_before_1Feb,valid_v7d_21Feb_18h,v7d_21Feb_18h_mm_per_day,lost_at_onset,last_reading_before_predictor_time,comparison_group,in_logistic_model,exclusion_reason
+24-1113,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,0.14285714285376425,False,False,surviving,True,
+24-1115,2014-01-04 06:00:00,2014-06-06 06:00:00,2014-02-17 00:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+24-1116,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,2.0000000000176685,False,False,surviving,True,
+24-1227,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,0.0,False,False,surviving,True,
+24-1482,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,-0.4285714285612947,False,False,surviving,True,
+24-1483,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,-0.14285714285376472,False,False,surviving,True,
+24-1538,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,-0.14285714285376472,False,False,surviving,True,
+24-1539,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,-0.28571428570753005,False,False,surviving,True,
+24-1596,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,0.0,False,False,surviving,True,
+24-1625,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,0.0,False,False,surviving,True,
+24-1696,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,0.14285714285376472,False,False,surviving,True,
+28-1088,2014-01-03 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,0.0,False,False,surviving,True,
+28-1375,2014-01-01 18:00:00,2014-02-23 00:00:00,2014-02-21 06:00:00,True,True,True,2.999999999994014,True,False,lost,True,
+28-1471,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-14 12:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+28-1472,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,-0.14285714285376472,False,False,surviving,True,
+28-1473,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,-0.28571428570752944,False,False,surviving,True,
+28-1634,2014-01-01 18:00:00,2014-02-22 12:00:00,2014-02-21 06:00:00,True,True,True,44.71428571430032,True,False,lost,True,
+28-1635,2014-01-01 18:00:00,2014-03-12 18:00:00,2014-02-19 18:00:00,True,True,False,,False,False,neither,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+28-1891,2014-01-01 18:00:00,2014-02-22 12:00:00,2014-02-21 06:00:00,True,True,True,44.857142857154074,True,False,lost,True,
+28-1892,2014-01-01 18:00:00,2014-03-12 18:00:00,2014-02-19 18:00:00,True,True,False,,False,False,neither,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+28-1939,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.7142857142688229,False,False,surviving,True,
+28-1940,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.28571428570753,False,False,surviving,True,
+28-1941,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,-0.28571428570753,False,False,surviving,True,
+28-1982,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,1.1428571428626044,False,False,surviving,True,
+28-1983,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.0,False,False,surviving,True,
+28-1984,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,-0.2857142857400114,False,False,surviving,True,
+28-986,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,1.5714285714238996,False,False,surviving,True,
+28-987,2014-01-03 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,0.28571428570753005,False,False,surviving,True,
+30-1993,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,4.428571428564156,False,False,surviving,True,
+30-1996,2014-01-01 12:00:00,2014-02-23 00:00:00,2014-02-21 18:00:00,True,True,True,5.571428571442993,True,False,lost,True,
+31-1384,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.2857142857163717,False,False,surviving,True,
+31-1385,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.7142857142776573,False,False,surviving,True,
+31-1386,2014-01-01 18:00:00,2014-05-19 00:00:00,2014-02-21 12:00:00,True,True,True,2.5714285714327283,False,False,surviving,True,
+31-1387,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,3.8571428571491,False,False,surviving,True,
+31-1425,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.7142857142688243,False,False,surviving,True,
+31-1426,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-19 18:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1427,2014-01-02 18:00:00,2014-03-13 18:00:00,2014-02-21 06:00:00,True,True,True,-0.14285714288624568,False,False,neither,True,
+31-1440,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,0.2857142857075286,False,False,surviving,True,
+31-1441,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.8571428571225873,False,False,surviving,True,
+31-1442,2014-01-01 18:00:00,2014-03-22 18:00:00,2014-02-21 06:00:00,True,True,True,0.57142857141506,False,False,surviving,True,
+31-1448,2014-01-02 18:00:00,2014-02-22 12:00:00,2014-02-19 18:00:00,True,True,False,,True,False,lost,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1461,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.5714285714238927,False,False,surviving,True,
+31-1464,2014-01-01 18:00:00,2014-02-16 12:00:00,2014-02-16 12:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1478,2014-01-01 18:00:00,2014-06-06 00:00:00,2014-02-21 06:00:00,True,True,True,32.42857142855167,False,False,surviving,True,
+31-1479,2014-01-02 18:00:00,2014-02-19 18:00:00,2014-02-19 18:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1481,2014-01-01 18:00:00,2014-01-21 12:00:00,2014-01-21 12:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1488,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,2.7142857142865005,False,False,surviving,True,
+31-1490,2014-01-02 18:00:00,2014-05-11 18:00:00,2014-02-21 06:00:00,True,True,True,10.999999999999687,False,False,surviving,True,
+31-1491,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,9.428571428575841,False,False,surviving,True,
+31-1496,2014-01-01 18:00:00,2014-02-22 12:00:00,2014-02-21 06:00:00,True,True,True,16.571428571426544,True,False,lost,True,
+31-1497,2014-01-02 00:00:00,2014-02-23 06:00:00,2014-02-21 18:00:00,True,True,True,32.07142857141732,True,False,lost,True,
+31-1498,2014-01-01 18:00:00,2014-02-02 00:00:00,2014-02-02 00:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1499,2014-01-01 18:00:00,2014-05-26 12:00:00,2014-02-19 18:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1500,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,16.0000000000114,False,False,surviving,True,
+31-1501,2014-01-02 18:00:00,2014-04-16 06:00:00,2014-02-21 06:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1502,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,13.999999999993742,False,False,surviving,True,
+31-1504,2014-01-01 12:00:00,2014-01-11 18:00:00,2014-01-11 18:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1505,2014-01-01 12:00:00,2014-08-06 00:00:00,2014-02-21 00:00:00,True,True,True,7.428571428590658,False,False,surviving,True,
+31-1521,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,2.7142857142865005,False,False,surviving,True,
+31-1523,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,12.857142857131143,False,False,surviving,True,
+31-1524,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,13.714285714286243,False,False,surviving,True,
+31-1530,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,22.999999999992035,False,False,surviving,True,
+31-1532,2014-01-01 18:00:00,2014-04-26 00:00:00,2014-02-21 18:00:00,True,True,True,16.857142857134097,False,False,surviving,True,
+31-1540,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,8.714285714274542,False,False,surviving,True,
+31-1586,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-20 00:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1587,2014-01-01 18:00:00,2014-08-02 00:00:00,2014-02-21 06:00:00,True,True,True,1.2857142856838817,False,False,surviving,True,
+31-1594,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,22.142857142885656,False,False,surviving,True,
+31-1595,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,17.714285714289083,False,False,surviving,True,
+31-1602,2014-01-02 00:00:00,2014-02-22 18:00:00,2014-02-21 00:00:00,True,True,False,,True,False,lost,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1606,2014-01-01 18:00:00,2014-06-11 18:00:00,2014-02-21 06:00:00,True,True,True,12.714285714277443,False,False,surviving,True,
+31-1607,2014-01-01 18:00:00,2014-02-22 18:00:00,2014-02-21 06:00:00,True,True,True,22.9999999999759,True,False,lost,True,
+31-1608,2014-01-03 00:00:00,2014-01-03 00:00:00,2014-01-03 00:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1626,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,12.57142857142357,False,False,surviving,True,
+31-1627,2014-01-01 18:00:00,2014-02-22 18:00:00,2014-02-21 06:00:00,True,True,True,17.71428571428906,True,False,lost,True,
+31-1628,2014-01-01 18:00:00,2014-02-22 18:00:00,2014-02-21 18:00:00,True,True,True,30.571428571420316,True,False,lost,True,
+31-1630,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,19.4285714285667,False,False,surviving,True,
+31-1632,2014-01-01 18:00:00,2014-02-15 18:00:00,2014-02-15 18:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1633,2014-01-01 18:00:00,2014-01-26 12:00:00,2014-01-26 12:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1637,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,0.7142857143013001,False,False,surviving,True,
+31-1638,2014-01-01 18:00:00,2014-06-05 18:00:00,2014-02-19 06:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1640,2014-01-01 18:00:00,2014-02-19 06:00:00,2014-02-19 06:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1641,2014-01-01 18:00:00,2014-02-22 18:00:00,2014-02-21 18:00:00,True,True,True,1.1428571428625998,True,False,lost,True,
+31-1642,2014-01-01 18:00:00,2014-02-23 00:00:00,2014-02-21 18:00:00,True,True,True,20.571428571429344,True,False,lost,True,
+31-1656,2014-01-01 18:00:00,2014-02-23 00:00:00,2014-02-21 00:00:00,True,True,True,22.714285714300804,True,False,lost,True,
+31-1683,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-19 06:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1684,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.0,False,False,surviving,True,
+31-1722,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,2.5714285714327287,False,False,surviving,True,
+31-1770,2014-01-01 12:00:00,2014-08-06 00:00:00,2014-02-21 12:00:00,True,True,True,1.2857142857163717,False,False,surviving,True,
+31-1771,2014-01-01 12:00:00,2014-02-08 18:00:00,2014-02-08 18:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1772,2014-01-01 12:00:00,2014-03-20 12:00:00,2014-02-21 12:00:00,True,True,True,1.9999999999851863,False,False,surviving,True,
+31-1773,2014-01-01 12:00:00,2014-08-06 00:00:00,2014-02-21 12:00:00,True,True,True,2.714285714286486,False,False,surviving,True,
+31-1776,2014-01-01 12:00:00,2014-02-15 18:00:00,2014-02-15 18:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1777,2014-01-01 12:00:00,2014-02-10 00:00:00,2014-02-10 00:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1778,2014-01-01 12:00:00,2014-02-22 18:00:00,2014-02-21 12:00:00,True,True,True,10.857142857145957,True,False,lost,True,
+31-1780,2014-01-01 18:00:00,2014-03-04 18:00:00,2014-02-21 18:00:00,True,True,True,23.142857142862088,False,False,neither,True,
+31-1796,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,24.142857142870927,False,False,surviving,True,
+31-1834,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.5714285714239,False,False,surviving,True,
+31-1835,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.9999999999851856,False,False,surviving,True,
+31-1836,2014-01-01 12:00:00,2014-04-13 00:00:00,2014-02-21 12:00:00,True,True,True,2.714285714286486,False,False,surviving,True,
+31-1837,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,4.142857142856629,False,False,surviving,True,
+31-1840,2014-01-01 18:00:00,2014-02-15 18:00:00,2014-02-15 18:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1841,2014-01-01 18:00:00,2014-08-05 18:00:00,2014-02-21 18:00:00,True,True,True,6.142857142874286,False,False,surviving,True,
+31-1842,2014-01-01 18:00:00,2014-02-23 00:00:00,2014-02-21 06:00:00,True,True,True,7.428571428558172,True,False,lost,True,
+31-1844,2014-01-01 18:00:00,2014-02-24 00:00:00,2014-02-21 18:00:00,True,True,True,3.571428571441572,True,False,lost,True,
+31-1845,2014-01-01 18:00:00,2014-04-25 12:00:00,2014-02-21 12:00:00,True,True,True,15.571428571450115,False,False,surviving,True,
+31-1846,2014-01-01 18:00:00,2014-08-02 18:00:00,2014-02-21 18:00:00,True,True,True,15.000000000002643,False,False,surviving,True,
+31-1847,2014-01-01 18:00:00,2014-06-02 18:00:00,2014-02-21 18:00:00,True,True,True,13.57142857143243,False,False,surviving,True,
+31-1863,2014-01-01 12:00:00,2014-02-23 00:00:00,2014-02-21 12:00:00,True,True,True,9.714285714283372,True,False,lost,True,
+31-1865,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 06:00:00,True,True,True,0.8571428571225944,False,False,surviving,True,
+31-1866,2014-01-01 18:00:00,2014-08-06 00:00:00,2014-02-21 06:00:00,True,True,True,0.5714285714150585,False,False,surviving,True,
+31-1867,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,9.285714285689602,False,False,surviving,True,
+31-1868,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,8.000000000005715,False,False,surviving,True,
+31-1869,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,6.999999999996873,False,False,surviving,True,
+31-1870,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,5.571428571459243,False,False,surviving,True,
+31-1871,2014-01-10 06:00:00,2014-01-25 00:00:00,2014-01-25 00:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+31-1893,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,2.5714285714327287,False,False,surviving,True,
+31-1910,2014-01-01 12:00:00,2014-08-06 12:00:00,2014-02-21 18:00:00,True,True,True,1.0428571428633435,False,False,surviving,True,
+31-1911,2014-01-01 12:00:00,2014-08-06 12:00:00,2014-02-21 18:00:00,True,True,True,3.7214285714282758,False,False,surviving,True,
+31-1912,2014-01-01 12:00:00,2014-08-06 12:00:00,2014-02-21 18:00:00,True,True,True,0.9285714285819535,False,False,surviving,True,
+31-1913,2014-01-01 12:00:00,2014-08-06 12:00:00,2014-02-21 18:00:00,True,True,True,0.5000000000206585,False,False,surviving,True,
+31-1914,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,0.5714285714150601,False,False,surviving,True,
+31-1915,2014-01-01 18:00:00,2014-08-06 06:00:00,2014-02-16 00:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1931,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,7.857142857151929,False,False,surviving,True,
+31-1932,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,2.9999999999940288,False,False,surviving,True,
+31-1957,2014-01-01 18:00:00,2014-02-23 06:00:00,2014-02-21 12:00:00,True,True,True,0.8571428571550713,True,False,lost,True,
+31-1977,2014-01-01 18:00:00,2014-08-05 00:00:00,2014-02-18 12:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-1992,2014-01-01 12:00:00,2014-06-05 00:00:00,2014-02-21 12:00:00,True,True,True,2.7142857142865005,False,False,surviving,True,
+31-2004,2014-01-01 18:00:00,2014-03-13 18:00:00,2014-02-21 12:00:00,True,True,True,4.7142857142716865,False,False,neither,True,
+31-2006,2014-01-01 12:00:00,2014-02-22 06:00:00,2014-02-21 18:00:00,True,True,True,1.2857142857163717,True,False,lost,True,
+31-2007,2014-01-01 12:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,6.142857142858042,False,False,surviving,True,
+31-2008,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,3.5714285714415643,False,False,surviving,True,
+31-2009,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-19 00:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-2010,2014-01-01 12:00:00,2014-08-06 06:00:00,2014-02-19 00:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+31-2080,2014-04-05 12:00:00,2014-08-06 06:00:00,,True,False,False,,False,False,neither,False,first reading on or after 1 Feb
+31-2132,2014-06-28 12:00:00,2014-08-06 06:00:00,,True,False,False,,False,False,neither,False,first reading on or after 1 Feb
+40-1631,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-19 12:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+40-1632,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-19 12:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+40-1633,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,8.428571428599499,False,False,surviving,True,
+40-1883,2014-01-02 00:00:00,2014-02-22 18:00:00,2014-02-21 18:00:00,True,True,True,1.5714285714238927,True,False,lost,True,
+40-1884,2014-01-02 00:00:00,2014-08-05 18:00:00,2014-02-21 18:00:00,True,True,True,1.5714285714238942,False,False,surviving,True,
+40-1886,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,2.0000000000176685,False,False,surviving,True,
+40-1888,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,8.714285714307028,False,False,surviving,True,
+40-1889,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,4.571428571417915,False,False,surviving,True,
+40-1890,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,2.99999999999403,False,False,surviving,True,
+40-1928,2014-01-02 00:00:00,2014-02-23 00:00:00,2014-02-21 18:00:00,True,True,True,1.2857142857163644,True,False,lost,True,
+40-1929,2014-01-02 00:00:00,2014-02-22 18:00:00,2014-02-21 12:00:00,True,True,True,7.857142857151956,True,False,lost,True,
+40-1933,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,1.9999999999851872,False,False,surviving,True,
+40-1934,2014-01-02 00:00:00,2014-02-16 00:00:00,2014-02-16 00:00:00,False,True,False,,False,False,neither,False,last reading before 20 Feb
+40-1937,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,1.7142857142776589,False,False,surviving,True,
+40-1938,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 18:00:00,True,True,True,30.00000000000522,False,False,surviving,True,
+40-1942,2014-01-04 18:00:00,2014-02-22 18:00:00,2014-02-18 18:00:00,True,True,False,,True,False,lost,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+40-1943,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.5714285714563831,False,False,surviving,True,
+40-1958,2014-01-02 00:00:00,2014-08-06 00:00:00,2014-02-21 18:00:00,True,True,True,1.7142857142776546,False,False,surviving,True,
+40-1959,2014-01-02 00:00:00,2014-02-22 18:00:00,2014-02-21 18:00:00,True,True,True,7.42857142855818,True,False,lost,True,
+40-1975,2014-01-02 00:00:00,2014-08-06 00:00:00,2014-02-21 12:00:00,True,True,True,1.1428571428626042,False,False,surviving,True,
+40-1976,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,1.1428571428626044,False,False,surviving,True,
+40-1978,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,0.571428571447541,False,False,surviving,True,
+40-1979,2014-01-04 06:00:00,2014-08-05 18:00:00,2014-02-15 12:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+40-1980,2014-01-02 00:00:00,2014-07-30 18:00:00,2014-02-20 00:00:00,True,True,False,,False,False,surviving,False,no 7-day velocity at 21 Feb 18:00 (no reading 7 days earlier or none within 24 h of 21 Feb 18:00)
+40-1981,2014-01-02 00:00:00,2014-08-06 06:00:00,2014-02-21 12:00:00,True,True,True,2.2857142857251955,False,False,surviving,True,
